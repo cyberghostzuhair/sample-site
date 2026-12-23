@@ -1,0 +1,785 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090B0D">
+  <meta name="description" content="Mohamed Zuhair (Cyberghost Zuhair) — technology enthusiast, digital creator and aerial cinematographer from Gampola, Sri Lanka. Discover personal visual work and SkyGhost Zuhair drone and event videography.">
+  <meta name="author" content="Cyberghost Zuhair">
+  <meta property="og:title" content="Cyberghost Zuhair® — Beyond the Ordinary">
+  <meta property="og:description" content="Exploring technology, creating digital experiences and capturing Sri Lanka from a different perspective. Featuring SkyGhost Zuhair.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_LK">
+  <meta property="og:image" content="assets/skyghost/ambuluwawa-aerial.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cyberghost Zuhair® — Beyond the Ordinary">
+  <meta name="twitter:description" content="Cyberghost Zuhair personal portfolio × SkyGhost Zuhair commercial drone and event videography, Sri Lanka.">
+  <title>Cyberghost Zuhair® × SkyGhost Zuhair — Beyond the Ordinary</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23090B0D'/%3E%3Crect x='3' y='3' width='58' height='58' fill='none' stroke='%23D9FF52' stroke-width='2.5'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='26' letter-spacing='-2' fill='%23D9FF52'%3ECG%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <!-- GSAP 3 + ScrollTrigger (graceful fallback built into script.js if offline) -->
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Ambient Liquid Aurora Stage (refracts through all glass layers) -->
+  <div class="liquid-stage" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+    <span class="orb orb-4"></span>
+  </div>
+
+  <!-- Ultra-subtle film grain overlay -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Scroll progress rail -->
+  <div class="site-progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <!-- Cinematic Preloader (skippable & reduced-motion aware) -->
+  <div class="preloader" id="preloader" role="status" aria-label="Loading Cyberghost Zuhair portfolio">
+    <div class="preloader-top">
+      <span>GAMPOLA / SRI LANKA</span>
+      <button class="preloader-skip" id="skipPreloader" type="button">SKIP ↵</button>
+    </div>
+    <div class="preloader-center">
+      <div class="preloader-mark" aria-hidden="true">CG<span>®</span></div>
+      <p class="preloader-sub">BEYOND THE ORDINARY.</p>
+    </div>
+    <div class="preloader-bottom">
+      <span>CYBERGHOST ZUHAIR × SKYGHOST</span>
+      <span id="loaderNumber">00%</span>
+    </div>
+    <div class="preloader-line" aria-hidden="true"><span id="loaderLine"></span></div>
+  </div>
+
+  <!-- Floating Liquid Glass Navigation Dock -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-glass">
+      <a class="brand-lockup" href="#top" aria-label="Cyberghost Zuhair home">
+        <span class="brand-symbol" aria-hidden="true">CG<span>®</span></span>
+        <span class="brand-copy">
+          <strong>CYBERGHOST<sup>®</sup></strong>
+          <small>ZUHAIR / SRI LANKA</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="siteNav">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+        <span class="nav-pill-indicator" id="navIndicator" aria-hidden="true"></span>
+        <a href="#about" data-nav="about"><span>01</span> About</a>
+        <a href="#world" data-nav="world"><span>02</span> Interests</a>
+        <a href="#work" data-nav="work"><span>03</span> Work</a>
+        <a href="#skyghost" data-nav="skyghost"><span>04</span> SkyGhost</a>
+        <a href="#toolkit" data-nav="toolkit"><span>05</span> Toolkit</a>
+        <a href="#contact" class="nav-contact magnetic" data-nav="contact">Let's talk <span aria-hidden="true">↗</span></a>
+        <div class="mobile-nav-meta">
+          <a href="https://www.instagram.com/cyberghost.zuhair/" target="_blank" rel="noopener noreferrer">@cyberghost.zuhair ↗</a>
+          <a href="https://www.instagram.com/skyghost.zuhair/" target="_blank" rel="noopener noreferrer">@skyghost.zuhair ↗</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ==================== HERO ==================== -->
+    <section class="hero section-shell" id="top" aria-labelledby="heroTitle">
+      <!-- Real atmospheric drone lens backdrop (supports video upgrade via SITE_MEDIA) -->
+      <div class="hero-ambient" id="heroMediaMount" aria-hidden="true">
+        <img class="hero-bg-img" src="assets/skyghost/above-the-clouds-gimbal.jpg" alt="" decoding="async">
+        <div class="hero-grid-bg" id="heroGrid"></div>
+        <div class="hero-glow"></div>
+        <div class="hero-vignette"></div>
+      </div>
+
+      <div class="hero-meta hero-anim">
+        <span class="eyebrow glass-chip"><i class="status-dot" aria-hidden="true"></i> DIGITAL CREATOR • AERIAL CINEMATOGRAPHY</span>
+        <span class="meta-right glass-chip">GAMPOLA, SRI LANKA <span class="meta-sep">/</span> 07.16°N · 80.58°E</span>
+      </div>
+
+      <div class="hero-main">
+        <div class="hero-copy">
+          <p class="hero-kicker hero-anim">CYBERGHOST<br>ZUHAIR.</p>
+          <h1 id="heroTitle" class="hero-title">
+            <span class="title-mask"><span class="title-inner">BEYOND THE</span></span>
+            <span class="title-mask"><span class="title-inner title-outline"><em>ORDINARY.</em></span></span>
+          </h1>
+          <div class="hero-bottom hero-anim">
+            <p class="hero-statement">Exploring technology, creating digital experiences and capturing the world from a different perspective.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary magnetic" href="#world" data-cursor="EXPLORE">
+                <span>EXPLORE MY WORLD</span>
+                <span class="btn-arrow" aria-hidden="true">↓</span>
+              </a>
+              <a class="btn btn-secondary magnetic" href="#skyghost" data-cursor="SKYGHOST">
+                <span>DISCOVER SKYGHOST</span>
+                <span class="btn-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Real Aerial Viewfinder Card (Ambuluwawa, Sri Lanka) -->
+        <a class="hero-visual glass-card tilt-card hero-anim" id="heroVisual" href="https://www.instagram.com/skyghost.zuhair/reel/DfiTcvmygkI/" target="_blank" rel="noopener noreferrer" data-cursor="WATCH REEL" aria-label="Watch Ambuluwawa aerial reel by SkyGhost Zuhair on Instagram">
+          <div class="hero-visual-inner">
+            <img src="assets/skyghost/ambuluwawa-aerial.jpg" alt="Aerial drone view looking down at the spiral tower of Ambuluwawa surrounded by green mountain forest in Sri Lanka" class="hero-card-img">
+            <div class="hero-card-scrim" aria-hidden="true"></div>
+            <div class="hud-corner hud-tl" aria-hidden="true"></div>
+            <div class="hud-corner hud-tr" aria-hidden="true"></div>
+            <div class="hud-corner hud-bl" aria-hidden="true"></div>
+            <div class="hud-corner hud-br" aria-hidden="true"></div>
+            <div class="visual-coordinates">
+              <span>AMBULUWAWA / LK</span>
+              <span class="hud-rec"><i aria-hidden="true"></i> LIVE REEL</span>
+            </div>
+            <div class="visual-caption">
+              <div>
+                <span class="caption-index">FEATURED AERIAL</span>
+                <strong>Where the Sky Meets the Soul</strong>
+              </div>
+              <span class="caption-arrow" aria-hidden="true">↗</span>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <div class="hero-scrollline hero-anim">
+        <a class="scroll-trigger" href="#about">
+          <span class="scroll-mouse" aria-hidden="true"><i></i></span>
+          <span>SCROLL TO EXPLORE</span>
+        </a>
+        <span class="scroll-line" aria-hidden="true"></span>
+        <span>01 — 06</span>
+      </div>
+    </section>
+
+    <!-- Kinetic Editorial Marquee -->
+    <div class="intro-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span>CYBERGHOST® ZUHAIR</span><b>✳</b>
+        <span>GAMPOLA, SRI LANKA</span><b>✳</b>
+        <span>TECHNOLOGY &amp; STORYTELLING</span><b>✳</b>
+        <span>AMBULUWAWA • HAPUTALE • JAYAMALAPURA</span><b>✳</b>
+        <span>SKYGHOST AERIAL</span><b>✳</b>
+        <span>DJI MINI 5 PRO × DAVINCI RESOLVE</span><b>✳</b>
+        <span>CYBERGHOST® ZUHAIR</span><b>✳</b>
+        <span>GAMPOLA, SRI LANKA</span><b>✳</b>
+        <span>TECHNOLOGY &amp; STORYTELLING</span><b>✳</b>
+        <span>AMBULUWAWA • HAPUTALE • JAYAMALAPURA</span><b>✳</b>
+        <span>SKYGHOST AERIAL</span><b>✳</b>
+        <span>DJI MINI 5 PRO × DAVINCI RESOLVE</span><b>✳</b>
+      </div>
+    </div>
+
+    <!-- ==================== 01 / ABOUT ME ==================== -->
+    <section class="about section-shell section-pad" id="about" aria-labelledby="aboutTitle">
+      <div class="section-heading reveal">
+        <span class="section-number">01 / ABOUT ME</span>
+        <span class="eyebrow">PERSONAL IDENTITY — @CYBERGHOST.ZUHAIR</span>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-left">
+          <div class="about-heading reveal">
+            <h2 id="aboutTitle">
+              <span class="mask-line"><span>The mind</span></span>
+              <span class="mask-line"><span>behind the <em>camera.</em></span></span>
+            </h2>
+          </div>
+
+          <div class="portrait-stack reveal">
+            <figure class="portrait-frame" data-parallax="0.035">
+              <img src="assets/cyberghost/tcmun-monochrome.jpg" alt="Monochrome portrait of Mohamed Zuhair (Cyberghost Zuhair) wearing a blazer" loading="lazy">
+              <div class="portrait-vignette" aria-hidden="true"></div>
+              <div class="hud-corner hud-tl" aria-hidden="true"></div>
+              <div class="hud-corner hud-tr" aria-hidden="true"></div>
+              <div class="hud-corner hud-bl" aria-hidden="true"></div>
+              <div class="hud-corner hud-br" aria-hidden="true"></div>
+              <figcaption class="portrait-caption">
+                <span>MOHAMED ZUHAIR</span>
+                <span>KANDY / GAMPOLA</span>
+              </figcaption>
+            </figure>
+
+            <div class="avatar-stamp glass-panel" title="@cyberghost.zuhair profile picture">
+              <img src="assets/profile/cyberghost-avatar.jpg" alt="Cyberghost Zuhair Instagram avatar" loading="lazy">
+              <div>
+                <strong>@cyberghost.zuhair</strong>
+                <span>1.9K+ FOLLOWERS · 64 POSTS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-copy reveal">
+          <p class="lead">I'm Mohamed Zuhair — known online as <strong>Cyberghost Zuhair</strong> — a technology enthusiast and digital creator based in Gampola, Sri Lanka.</p>
+          <p>My curiosity sits at the crossroads of technology and visual storytelling. On the digital side, I explore cybersecurity, artificial intelligence, web development, software, and computers.</p>
+          <p>Behind the camera, I travel around Sri Lanka capturing misty mornings in Jayamalapura and Haputale, aerial perspectives above Ambuluwawa, wildlife and everyday moments — shaping raw footage into cinematic edits with DaVinci Resolve.</p>
+          <p class="about-closing">This portfolio connects both sides of what I build: my personal creative &amp; technology world here, and <strong>SkyGhost Zuhair</strong>, my dedicated commercial drone and event videography brand.</p>
+
+          <div class="about-facts glass-panel" aria-label="Confirmed profile details">
+            <div><span>BASE</span><strong>Gampola, Sri Lanka</strong></div>
+            <div><span>FLIGHT</span><strong>DJI Mini 5 Pro</strong></div>
+            <div><span>GRADE</span><strong>DaVinci Resolve</strong></div>
+            <div><span>BRAND</span><strong>Building @skyghost.zuhair</strong></div>
+          </div>
+
+          <div class="about-signoff">
+            <a href="https://www.instagram.com/cyberghost.zuhair/" target="_blank" rel="noopener noreferrer">INSTAGRAM @CYBERGHOST.ZUHAIR ↗</a>
+            <a href="https://www.threads.com/@cyberghost.zuhair" target="_blank" rel="noopener noreferrer">THREADS ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 02 / MY INTERESTS ==================== -->
+    <section class="world section-shell section-pad" id="world" aria-labelledby="worldTitle">
+      <div class="section-heading reveal">
+        <span class="section-number">02 / MY INTERESTS</span>
+        <span class="eyebrow">CURIOSITY ACROSS TECH &amp; VISUAL CRAFT</span>
+      </div>
+
+      <div class="world-top reveal">
+        <h2 id="worldTitle">Different interests.<br><em>One curious mind.</em></h2>
+        <p>Select any area below to read what keeps me learning, exploring, and creating between screens and skies.</p>
+      </div>
+
+      <div class="interest-grid" role="tablist" aria-label="Personal interests and creative activities">
+        <button class="interest-card glass-card is-active reveal" type="button" role="tab" aria-selected="true" aria-controls="interestPanel" id="tab-cyber" data-interest="cyber" data-cursor="SELECT">
+          <span class="card-num">01</span>
+          <div class="interest-icon" aria-hidden="true">⌘</div>
+          <h3>Cybersecurity</h3>
+          <p>Exploring digital security, privacy and connected systems.</p>
+          <span class="card-foot">INTEREST <i aria-hidden="true">→</i></span>
+        </button>
+
+        <button class="interest-card glass-card reveal" type="button" role="tab" aria-selected="false" aria-controls="interestPanel" id="tab-ai" data-interest="ai" data-cursor="SELECT">
+          <span class="card-num">02</span>
+          <div class="interest-icon" aria-hidden="true">✳</div>
+          <h3>Artificial Intelligence</h3>
+          <p>Discovering AI tools, intelligent workflows and emerging ideas.</p>
+          <span class="card-foot">INTEREST <i aria-hidden="true">→</i></span>
+        </button>
+
+        <button class="interest-card glass-card reveal" type="button" role="tab" aria-selected="false" aria-controls="interestPanel" id="tab-web" data-interest="web" data-cursor="SELECT">
+          <span class="card-num">03</span>
+          <div class="interest-icon" aria-hidden="true">⌁</div>
+          <h3>Web Development</h3>
+          <p>Designing websites and interactive digital experiences.</p>
+          <span class="card-foot">INTEREST <i aria-hidden="true">→</i></span>
+        </button>
+
+        <button class="interest-card glass-card reveal" type="button" role="tab" aria-selected="false" aria-controls="interestPanel" id="tab-tech" data-interest="tech" data-cursor="SELECT">
+          <span class="card-num">04</span>
+          <div class="interest-icon" aria-hidden="true">◉</div>
+          <h3>Technology &amp; Computers</h3>
+          <p>Learning about hardware, software and everyday tools.</p>
+          <span class="card-foot">INTEREST <i aria-hidden="true">→</i></span>
+        </button>
+      </div>
+
+      <!-- Creative threads bar (Travel, Aerial Cinematography, Video Editing) -->
+      <div class="creative-threads reveal" role="group" aria-label="Creative activities">
+        <span class="threads-label">CREATIVE SIDE</span>
+        <button class="thread-chip" type="button" data-interest="travel">05 — Travel &amp; Exploration</button>
+        <button class="thread-chip" type="button" data-interest="aerial">06 — Aerial Cinematography</button>
+        <button class="thread-chip" type="button" data-interest="editing">07 — Video Editing &amp; Color</button>
+      </div>
+
+      <!-- Interactive detail readout synced to the selected interest -->
+      <div class="interest-panel glass-panel reveal" id="interestPanel" role="tabpanel" aria-labelledby="tab-cyber" aria-live="polite">
+        <div class="interest-panel-index" id="interestIndex">FOCUS / 01</div>
+        <div class="interest-panel-body">
+          <h4 id="interestHeading">Cybersecurity — Understanding how connected tech stays safe</h4>
+          <p id="interestBody">Drawn to digital security, privacy, and how modern connected systems protect people and ideas online. Explored as an ongoing personal interest and curiosity.</p>
+        </div>
+        <div class="interest-panel-tags" id="interestTags">
+          <span>Digital Security</span>
+          <span>Privacy</span>
+          <span>Connected Systems</span>
+        </div>
+      </div>
+
+      <p class="small-note reveal">Listed as personal interests and creative activities — not formal certifications or professional accreditations.</p>
+    </section>
+
+    <!-- ==================== 03 / SELECTED VISUAL WORK ==================== -->
+    <section class="work" id="work" aria-labelledby="workTitle">
+      <div class="work-header section-shell reveal">
+        <div class="section-heading">
+          <span class="section-number">03 / SELECTED VISUAL WORK</span>
+          <span class="eyebrow">REAL FRAMES FROM @CYBERGHOST.ZUHAIR × @SKYGHOST.ZUHAIR</span>
+        </div>
+        <div class="work-heading">
+          <h2 id="workTitle">A different<br><em>point of view.</em></h2>
+          <p>Authentic frames sourced directly from my public Instagram posts and Reels. Select any card to view project details or watch the original Reel on Instagram.</p>
+        </div>
+
+        <div class="work-controls">
+          <div class="work-filters" role="group" aria-label="Filter visual work by category">
+            <button class="filter-btn is-active" type="button" data-filter="all">All <span>06</span></button>
+            <button class="filter-btn" type="button" data-filter="aerial">Aerial</button>
+            <button class="filter-btn" type="button" data-filter="travel">Travel</button>
+            <button class="filter-btn" type="button" data-filter="photography">Photography</button>
+            <button class="filter-btn" type="button" data-filter="edits">Cinematic Edits</button>
+            <button class="filter-btn" type="button" data-filter="bts">Behind the Flight</button>
+          </div>
+          <div class="work-nav-arrows">
+            <button class="arrow-circle" id="workPrev" type="button" aria-label="Previous work">←</button>
+            <span class="work-counter" id="workCounter">01 / 06</span>
+            <button class="arrow-circle" id="workNext" type="button" aria-label="Next work">→</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- GSAP ScrollTrigger Pinned Horizontal Gallery (desktop) / swipe & stack (mobile) -->
+      <div class="work-pin-wrapper" id="workPinWrapper">
+        <div class="work-sticky" id="workSticky">
+          <div class="work-track" id="workTrack">
+            <!-- 01: Ambuluwawa Aerial -->
+            <article class="work-card" data-category="aerial travel" data-id="0">
+              <button class="work-card-btn" type="button" data-open-modal="0" data-cursor="VIEW REEL">
+                <div class="work-image work-ratio-tall">
+                  <img src="assets/skyghost/ambuluwawa-aerial.jpg" alt="High-angle aerial drone view of Ambuluwawa spiral tower surrounded by forest in Sri Lanka" loading="lazy">
+                  <span class="image-topline">AMBULUWAWA / NOV 2026</span>
+                  <span class="image-badge is-reel">REEL · IG ↗</span>
+                </div>
+                <div class="work-meta">
+                  <div>
+                    <span class="work-category">AERIAL / TRAVEL</span>
+                    <h3>Ambuluwawa — Where the Sky Meets the Soul</h3>
+                    <p>High-angle descent over the iconic spiral tower framed by Central Highland forest.</p>
+                  </div>
+                  <span class="work-index">01</span>
+                </div>
+              </button>
+            </article>
+
+            <!-- 02: Doomsday Jamalapura Edit -->
+            <article class="work-card" data-category="aerial edits" data-id="1">
+              <button class="work-card-btn" type="button" data-open-modal="1" data-cursor="VIEW REEL">
+                <div class="work-image work-ratio-wide">
+                  <img src="assets/thumbnails/doomsday-jamalapura.jpg" alt="Mirrored aerial landscape edit of Jamalapura hills in moody teal color grade" loading="lazy">
+                  <span class="image-topline">JAMALAPURA / DEC 2026</span>
+                  <span class="image-badge is-reel">REEL · IG ↗</span>
+                </div>
+                <div class="work-meta">
+                  <div>
+                    <span class="work-category">CINEMATIC EDITS / AERIAL</span>
+                    <h3>What If… Doomsday in Jamalapura</h3>
+                    <p>Mirrored hometown aerial recreation shot on DJI Mini 5 Pro &amp; graded in DaVinci Resolve.</p>
+                  </div>
+                  <span class="work-index">02</span>
+                </div>
+              </button>
+            </article>
+
+            <!-- 03: Gampola Nature Photography (CLEAN photo!) -->
+            <article class="work-card" data-category="photography travel" data-id="2">
+              <button class="work-card-btn" type="button" data-open-modal="2" data-cursor="INSPECT">
+                <div class="work-image work-ratio-square">
+                  <img src="assets/cyberghost/nature-bird-gampola.jpg" alt="Small wild bird perched beside crimson palm trunks and dark fruit in Gampola, Sri Lanka" class="pos-bottom" loading="lazy">
+                  <span class="image-topline">GAMPOLA / NOV 2026</span>
+                  <span class="image-badge">PHOTO · CLEAN</span>
+                </div>
+                <div class="work-meta">
+                  <div>
+                    <span class="work-category">LANDSCAPES &amp; PHOTOGRAPHY</span>
+                    <h3>Nature Frame — Gampola</h3>
+                    <p>Candid wildlife close-up captured on iPhone 14 Pro (77mm, f/2.8, ISO 250).</p>
+                  </div>
+                  <span class="work-index">03</span>
+                </div>
+              </button>
+            </article>
+
+            <!-- 04: Color Grading Before & After -->
+            <article class="work-card" data-category="aerial edits" data-id="3">
+              <button class="work-card-btn" type="button" data-open-modal="3" data-cursor="VIEW REEL">
+                <div class="work-image work-ratio-wide">
+                  <img src="assets/thumbnails/color-grade-mountains-clean.jpg" alt="Misty Sri Lankan mountain ridges aerial frame showcasing cinematic color grading" loading="lazy">
+                  <span class="image-topline">COLOR GRADE / DEC 2026</span>
+                  <span class="image-badge is-reel">REEL · IG ↗</span>
+                </div>
+                <div class="work-meta">
+                  <div>
+                    <span class="work-category">CINEMATIC EDITS</span>
+                    <h3>Misty Ridges — Before &amp; After Grade</h3>
+                    <p>Film-inspired atmospheric grading study over rolling cloud-wrapped hills.</p>
+                  </div>
+                  <span class="work-index">04</span>
+                </div>
+              </button>
+            </article>
+
+            <!-- 05: DJI RC Live Flight -->
+            <article class="work-card" data-category="bts aerial" data-id="4">
+              <button class="work-card-btn" type="button" data-open-modal="4" data-cursor="VIEW REEL">
+                <div class="work-image work-ratio-tall">
+                  <img src="assets/skyghost/dji-rc-controller.jpg" alt="Close-up of hands flying with the DJI RC screen controller showing live aerial feed" loading="lazy">
+                  <span class="image-topline">BODHI KALPAK / DEC 2026</span>
+                  <span class="image-badge is-reel">REEL · IG ↗</span>
+                </div>
+                <div class="work-meta">
+                  <div>
+                    <span class="work-category">BEHIND THE FLIGHT</span>
+                    <h3>Bodhi Kalpak — Live Flight POV</h3>
+                    <p>Hands-on DJI RC control capturing smooth low-altitude framing in real time.</p>
+                  </div>
+                  <span class="work-index">05</span>
+                </div>
+              </button>
+            </article>
+
+            <!-- 06: Outdoor Editorial Portrait -->
+            <article class="work-card" data-category="photography" data-id="5">
+              <button class="work-card-btn" type="button" data-open-modal="5" data-cursor="INSPECT">
+                <div class="work-image work-ratio-square">
+                  <img src="assets/cyberghost/portrait-outdoor.jpg" alt="Outdoor portrait of Cyberghost Zuhair under a moody teal-blue sky" class="pos-face-low" loading="lazy">
+                  <span class="image-topline">PERSONAL / OCT 2025</span>
+                  <span class="image-badge">PHOTO · CLEAN</span>
+                </div>
+                <div class="work-meta">
+                  <div>
+                    <span class="work-category">PORTRAIT / EXPERIMENTS</span>
+                    <h3>Cool Teal Atmospheric Portrait</h3>
+                    <p>Personal visual portrait graded in cool teal-slate tones with negative sky space.</p>
+                  </div>
+                  <span class="work-index">06</span>
+                </div>
+              </button>
+            </article>
+          </div>
+
+          <div class="work-track-progress section-shell" aria-hidden="true">
+            <span class="track-bar"><i id="workProgressFill"></i></span>
+            <span class="track-hint">SCROLL TO EXPLORE GALLERY →</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="work-foot section-shell reveal">
+        <span>REEL THUMBNAILS INCLUDE INSTAGRAM'S PLAY ICON — FULL-RES UPGRADE SLOTS LISTED IN ASSET_MANIFEST.MD</span>
+        <a class="text-link" href="https://www.instagram.com/cyberghost.zuhair/" target="_blank" rel="noopener noreferrer">SEE ALL 64 POSTS <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <!-- ==================== 04 / SKYGHOST ZUHAIR SHOWCASE ==================== -->
+    <section class="skyghost" id="skyghost" aria-labelledby="skyghostTitle">
+      <div class="skyghost-backdrop" aria-hidden="true"></div>
+
+      <!-- Animated Topographical Contours -->
+      <svg class="skyghost-contours" viewBox="0 0 1440 900" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <path d="M-120 680C180 560 400 720 710 560C1020 400 1200 470 1560 280" stroke="currentColor" stroke-width="1"/>
+        <path d="M-120 600C210 470 430 630 740 470C1050 310 1230 370 1560 190" stroke="currentColor" stroke-width="1"/>
+        <path d="M-120 520C240 380 460 540 770 380C1080 220 1260 270 1560 100" stroke="currentColor" stroke-width="1"/>
+        <path d="M-120 760C150 650 370 810 680 650C990 490 1170 570 1560 370" stroke="currentColor" stroke-width="1"/>
+        <circle cx="1110" cy="390" r="150" stroke="currentColor" stroke-width="1" stroke-dasharray="4 8"/>
+        <circle cx="1110" cy="390" r="245" stroke="currentColor" stroke-width="0.7" opacity="0.5"/>
+      </svg>
+
+      <div class="skyghost-transition-band" aria-hidden="true">
+        <span>COMMERCIAL VIDEOGRAPHY DIVISION</span>
+        <span>SEPARATE FROM PERSONAL PROFILE</span>
+        <span>GAMPOLA • SRI LANKA</span>
+      </div>
+
+      <div class="skyghost-inner section-shell">
+        <div class="section-heading light reveal">
+          <span class="section-number">04 / SKYGHOST ZUHAIR</span>
+          <span class="eyebrow">CAPTURE • CREATE • ELEVATE</span>
+        </div>
+
+        <div class="skyghost-content">
+          <div class="skyghost-title reveal">
+            <div class="sgz-brand-badge">
+              <img src="assets/profile/skyghost-logo.jpg" alt="SkyGhost Zuhair SGZ official emblem" loading="lazy">
+              <span>OFFICIAL COMMERCIAL BRAND<br><strong>OWNER: @CYBERGHOST.ZUHAIR</strong></span>
+            </div>
+            <h2 id="skyghostTitle">
+              <span class="mask-line"><span>SKY<em>GHOST</em></span></span>
+              <span class="mask-line"><span class="skyghost-subname">ZUHAIR.</span></span>
+            </h2>
+            <p class="skyghost-tagline">THE WORLD FROM A DIFFERENT ANGLE.</p>
+          </div>
+
+          <div class="skyghost-description reveal">
+            <p class="lead">Capturing moments, places and perspectives through cinematic drone and event videography across Sri Lanka.</p>
+            <p>Dedicated to weddings, engagements, walimah celebrations, school and commercial events, travel and tourism visuals, resorts, and real estate — built separately from my personal technology profile.</p>
+            <div class="skyghost-cta-row">
+              <a class="btn btn-primary magnetic" href="https://www.instagram.com/skyghost.zuhair/" target="_blank" rel="noopener noreferrer" data-cursor="IG">
+                <span>@SKYGHOST.ZUHAIR</span>
+                <span class="btn-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="text-link" href="https://skyghostzuhair.unaux.com/" target="_blank" rel="noopener noreferrer">BRAND WEBSITE <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive 5-Service Showcase -->
+        <div class="skyghost-services reveal">
+          <div class="service-list" role="tablist" aria-label="SkyGhost Zuhair videography services">
+            <button class="service-row is-active" type="button" role="tab" aria-selected="true" aria-controls="servicePreview" id="svc-tab-weddings" data-service="weddings">
+              <span class="service-code">01</span>
+              <span class="service-name">WEDDINGS</span>
+              <span class="service-kind">Wedding • Engagement • Walimah</span>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="service-row" type="button" role="tab" aria-selected="false" aria-controls="servicePreview" id="svc-tab-events" data-service="events">
+              <span class="service-code">02</span>
+              <span class="service-name">EVENTS</span>
+              <span class="service-kind">Event &amp; School Coverage</span>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="service-row" type="button" role="tab" aria-selected="false" aria-controls="servicePreview" id="svc-tab-travel" data-service="travel">
+              <span class="service-code">03</span>
+              <span class="service-name">TRAVEL</span>
+              <span class="service-kind">Travel &amp; Tourism Films</span>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="service-row" type="button" role="tab" aria-selected="false" aria-controls="servicePreview" id="svc-tab-property" data-service="property">
+              <span class="service-code">04</span>
+              <span class="service-name">PROPERTY</span>
+              <span class="service-kind">Resorts &amp; Real Estate</span>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="service-row" type="button" role="tab" aria-selected="false" aria-controls="servicePreview" id="svc-tab-aerial" data-service="aerial">
+              <span class="service-code">05</span>
+              <span class="service-name">AERIAL</span>
+              <span class="service-kind">Drone Cinematography &amp; Promos</span>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </button>
+          </div>
+
+          <div class="service-preview glass-panel" id="servicePreview" role="tabpanel" aria-labelledby="svc-tab-weddings" aria-live="polite">
+            <div class="service-preview-visual" id="serviceVisual" data-theme="weddings">
+              <img id="svcPreviewImg" src="assets/skyghost/pilot-porch-launch.jpg" alt="SkyGhost Zuhair pilot preparing drone launch" loading="lazy">
+              <div class="svc-scrim" aria-hidden="true"></div>
+              <div class="hud-corner hud-tl" aria-hidden="true"></div>
+              <div class="hud-corner hud-tr" aria-hidden="true"></div>
+              <div class="hud-corner hud-bl" aria-hidden="true"></div>
+              <div class="hud-corner hud-br" aria-hidden="true"></div>
+              <span class="svc-frame-top" id="svcFrameTop">SGZ / SERVICE — 01</span>
+              <span class="svc-frame-center" id="svcFrameCenter">UPLOAD WEDDING STILL FOR THIS SLOT</span>
+              <span class="svc-frame-bottom" id="svcFrameBottom">AVAILABLE ACROSS SRI LANKA</span>
+            </div>
+            <div class="service-preview-meta">
+              <span id="svcMetaCode">01 — WEDDING, ENGAGEMENT &amp; WALIMAH</span>
+              <p id="svcMetaDesc">Atmospheric coverage crafted with sweeping aerial reveals and intimate ceremony framing. Book at least one week ahead for drone flight coordination.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="skyghost-footline">
+          <span>BASE: GAMPOLA, SRI LANKA</span>
+          <span>MINIMUM 1 WEEK NOTICE FOR DRONE BOOKINGS</span>
+          <a href="tel:+94785401673">WHATSAPP / CALL: +94 785 401 673</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 05 / TOOLS & CREATIVE WORKFLOW ==================== -->
+    <section class="toolkit section-shell section-pad" id="toolkit" aria-labelledby="toolkitTitle">
+      <div class="section-heading reveal">
+        <span class="section-number">05 / TOOLS &amp; WORKFLOW</span>
+        <span class="eyebrow">CONFIRMED EQUIPMENT &amp; SOFTWARE</span>
+      </div>
+
+      <div class="toolkit-header reveal">
+        <h2 id="toolkitTitle">Two core tools.<br><em>Endless angles.</em></h2>
+      </div>
+
+      <div class="toolkit-cards reveal">
+        <article class="tool-visual-card glass-card tilt-card">
+          <div class="tool-media">
+            <img src="assets/skyghost/dji-mini-hover.jpg" alt="DJI Mini 5 Pro drone hovering against pine forest backdrop" loading="lazy">
+            <div class="tool-media-scrim" aria-hidden="true"></div>
+            <span class="tool-media-tag">01 / AERIAL CINEMATOGRAPHY</span>
+          </div>
+          <div class="tool-content">
+            <h3>DJI Mini 5 Pro</h3>
+            <p>Used for aerial exploration, highland landscapes, and commercial drone cinematography across Sri Lanka.</p>
+            <a href="https://www.instagram.com/cyberghost.zuhair/reel/DeuPrWEPU4E/" target="_blank" rel="noopener noreferrer" class="tool-link">WATCH FLIGHT REEL ↗</a>
+          </div>
+        </article>
+
+        <article class="tool-visual-card glass-card tilt-card">
+          <div class="tool-media">
+            <img src="assets/thumbnails/color-grade-mountains-clean.jpg" alt="Misty Sri Lankan mountains aerial color grade study in DaVinci Resolve" loading="lazy">
+            <div class="tool-media-scrim" aria-hidden="true"></div>
+            <span class="tool-media-tag">02 / EDITING &amp; COLOR GRADING</span>
+          </div>
+          <div class="tool-content">
+            <h3>DaVinci Resolve</h3>
+            <p>Used for video editing, atmospheric pacing, and shaping raw aerial clips into cinema-inspired color grades.</p>
+            <a href="https://www.instagram.com/cyberghost.zuhair/reel/DglQeSXTqAF/" target="_blank" rel="noopener noreferrer" class="tool-link">WATCH GRADE STUDY ↗</a>
+          </div>
+        </article>
+      </div>
+
+      <p class="small-note reveal">Only verified tools explicitly confirmed in the owner's public profiles and brief are featured above. Specific deliverables are agreed per booking.</p>
+    </section>
+
+    <!-- ==================== MINDSET STATEMENT ==================== -->
+    <section class="statement section-shell" aria-label="Creative statement">
+      <div class="statement-mark reveal" data-parallax="0.05" aria-hidden="true">“</div>
+      <p class="statement-text reveal">Stay curious.<br>See from above.<br><em>Keep creating.</em></p>
+      <span class="statement-credit reveal">— CYBERGHOST ZUHAIR × SKYGHOST ZUHAIR</span>
+    </section>
+
+    <!-- ==================== 06 / CONTACT ==================== -->
+    <section class="contact section-shell section-pad" id="contact" aria-labelledby="contactTitle">
+      <div class="section-heading reveal">
+        <span class="section-number">06 / CONTACT &amp; ENQUIRIES</span>
+        <span class="eyebrow">PERSONAL &amp; COMMERCIAL CHANNELS SEPARATED</span>
+      </div>
+
+      <div class="contact-main">
+        <div class="contact-copy reveal">
+          <h2 id="contactTitle">Let's create something<br><em>worth remembering.</em></h2>
+          <p class="contact-lead">Reach out to the right profile depending on your conversation — tech &amp; creator collaborations go to Cyberghost; drone &amp; event bookings go to SkyGhost Zuhair.</p>
+
+          <div class="contact-links">
+            <a class="contact-channel" href="https://www.instagram.com/cyberghost.zuhair/" target="_blank" rel="noopener noreferrer" data-cursor="PERSONAL">
+              <div>
+                <span class="channel-tag">PERSONAL &amp; TECH COLLABS — CYBERGHOST</span>
+                <strong>@cyberghost.zuhair</strong>
+              </div>
+              <span class="channel-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="contact-channel is-skyghost" href="https://www.instagram.com/skyghost.zuhair/" target="_blank" rel="noopener noreferrer" data-cursor="BOOKING">
+              <div>
+                <span class="channel-tag">COMMERCIAL VIDEOGRAPHY — SKYGHOST ZUHAIR</span>
+                <strong>@skyghost.zuhair</strong>
+              </div>
+              <span class="channel-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="contact-channel" href="https://wa.me/94785401673" target="_blank" rel="noopener noreferrer" data-cursor="WHATSAPP">
+              <div>
+                <span class="channel-tag">DIRECT WHATSAPP / CALL (PUBLIC SKYGHOST LINE)</span>
+                <strong>+94 785 401 673</strong>
+              </div>
+              <span class="channel-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <div class="contact-channel is-static">
+              <div>
+                <span class="channel-tag">EMAIL</span>
+                <strong>Available on request via DM</strong>
+              </div>
+              <span class="channel-tag">DIRECT</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Honest Service Enquiry Message Helper (No fake backend submission) -->
+        <div class="enquiry-card glass-card reveal" aria-labelledby="enquiryHeading">
+          <div class="enquiry-card-top">
+            <span id="enquiryHeading">SERVICE ENQUIRY BUILDER</span>
+            <span class="enquiry-dot" aria-hidden="true">SGZ✳</span>
+          </div>
+
+          <p class="enquiry-intro">Pick your enquiry type to generate a ready-to-send message, then open Instagram DM or WhatsApp directly.</p>
+
+          <div class="enquiry-pills" role="group" aria-label="Enquiry category">
+            <button class="enquiry-pill is-active" type="button" data-enquiry="Wedding">Wedding</button>
+            <button class="enquiry-pill" type="button" data-enquiry="Event">Event</button>
+            <button class="enquiry-pill" type="button" data-enquiry="Travel">Travel</button>
+            <button class="enquiry-pill" type="button" data-enquiry="Property">Property</button>
+            <button class="enquiry-pill" type="button" data-enquiry="Aerial">Aerial</button>
+            <button class="enquiry-pill" type="button" data-enquiry="Personal">Personal</button>
+          </div>
+
+          <div class="enquiry-preview">
+            <span class="preview-label" id="enquiryDestination">TO: @SKYGHOST.ZUHAIR (VIDEOGRAPHY)</span>
+            <p id="enquiryMessage">Hi SkyGhost Zuhair, I'd like to enquire about wedding / engagement / walimah cinematography in Sri Lanka. Date &amp; location: [add details].</p>
+          </div>
+
+          <div class="enquiry-actions">
+            <button class="btn btn-secondary" id="copyEnquiryBtn" type="button">
+              <span id="copyEnquiryLabel">COPY MESSAGE</span>
+              <span aria-hidden="true">⧉</span>
+            </button>
+            <a class="btn btn-primary magnetic" id="enquiryDirectBtn" href="https://www.instagram.com/skyghost.zuhair/" target="_blank" rel="noopener noreferrer" data-cursor="OPEN">
+              <span id="enquiryDirectLabel">OPEN INSTAGRAM</span>
+              <span class="btn-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <p class="enquiry-status" id="enquiryStatus" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="drone-notice glass-panel reveal" role="note">
+        <span class="notice-tag">OPERATIONAL NOTE</span>
+        <p>Drone bookings require at least 1 week's notice. All aerial flights and shoots are subject to applicable Sri Lankan drone rules, location restrictions, weather conditions, and required permissions.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer section-shell">
+    <div class="footer-brands">
+      <a class="footer-brand" href="#top">CYBERGHOST<span>®</span></a>
+      <span class="footer-divider" aria-hidden="true">×</span>
+      <a class="footer-brand secondary" href="#skyghost">SKYGHOST</a>
+    </div>
+    <div class="footer-mid">
+      <span>BEYOND THE ORDINARY.</span>
+      <span>GAMPOLA, SRI LANKA</span>
+    </div>
+    <div class="footer-socials">
+      <a href="https://www.instagram.com/cyberghost.zuhair/" target="_blank" rel="noopener noreferrer">@cyberghost.zuhair</a>
+      <a href="https://www.instagram.com/skyghost.zuhair/" target="_blank" rel="noopener noreferrer">@skyghost.zuhair</a>
+      <a href="https://www.threads.com/@cyberghost.zuhair" target="_blank" rel="noopener noreferrer">Threads</a>
+    </div>
+    <div class="footer-right">
+      <span>© <span id="year"></span> MOHAMED ZUHAIR</span>
+      <a class="back-to-top magnetic" href="#top">BACK TO TOP ↑</a>
+    </div>
+  </footer>
+
+  <!-- ==================== LIGHTBOX MODAL ==================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+    <div class="lightbox-backdrop" data-close-modal></div>
+    <div class="lightbox-panel" role="document">
+      <div class="lightbox-head">
+        <span class="lightbox-cat" id="lightboxCat">CATEGORY</span>
+        <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close preview" data-close-modal>CLOSE ×</button>
+      </div>
+      <div class="lightbox-media" id="lightboxMedia"></div>
+      <div class="lightbox-body">
+        <div>
+          <h3 id="lightboxTitle">Title</h3>
+          <p id="lightboxDesc">Description</p>
+        </div>
+        <div class="lightbox-meta">
+          <span id="lightboxMetaInfo">LOCATION · DATE</span>
+          <span id="lightboxAssetPath">assets/...</span>
+          <a class="btn btn-primary" id="lightboxLink" href="https://www.instagram.com/cyberghost.zuhair/" target="_blank" rel="noopener noreferrer">
+            <span id="lightboxLinkLabel">WATCH ON INSTAGRAM</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Minimal Custom Cursor (pointer: fine only) -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true">
+    <span class="cursor-label" id="cursorLabel"></span>
+  </div>
+</body>
+</html>

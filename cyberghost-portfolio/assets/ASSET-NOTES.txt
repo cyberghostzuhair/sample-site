@@ -1,0 +1,2 @@
+Add your own original media to this folder. Suggested filenames are documented in ../README.md and ../ANTIGRAVITY_PROMPT.md.
+No third-party images or footage are bundled in this starter.

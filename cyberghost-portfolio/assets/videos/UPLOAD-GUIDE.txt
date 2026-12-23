@@ -1,0 +1,5 @@
+Upload your original high-resolution MP4 reels here when ready:
+- hero-reel.mp4 (16:9, 1080p/4K, H.264, muted loop, 10-20s, < 12MB)
+- skyghost-reel.mp4 (16:9, 1080p, H.264, muted loop)
+
+Instagram does not expose raw MP4 downloads publicly without authentication, so no MP4 videos were downloaded automatically. See ../../ASSET_MANIFEST.md for the complete upload list.
